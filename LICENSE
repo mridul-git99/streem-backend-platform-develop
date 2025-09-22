@@ -1,0 +1,82 @@
+MIT License
+
+Copyright (c) 2025 Leucine Technologies Private Limited
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Additional License Information
+
+### Third-Party Dependencies
+
+This software includes third-party dependencies that are licensed under their respective licenses:
+
+#### Backend Dependencies
+- **Spring Boot** - Apache License 2.0
+- **PostgreSQL JDBC Driver** - BSD 2-Clause License
+- **MongoDB Java Driver** - Apache License 2.0
+- **Hibernate** - GNU Lesser General Public License (LGPL) 2.1
+- **Liquibase** - Apache License 2.0
+- **Jackson** - Apache License 2.0
+- **SLF4J** - MIT License
+- **JUnit** - Eclipse Public License 2.0
+
+#### Data and Documentation
+- **Database Schema** - Proprietary to Leucine Technologies
+- **API Documentation** - Creative Commons Attribution 4.0 International
+- **Business Logic** - Proprietary to Leucine Technologies
+
+### Commercial Use
+
+While this software is available under the MIT License, commercial use may be subject to additional terms and conditions. For commercial licensing, enterprise support, or custom development, please contact:
+
+**Leucine Technologies Private Limited**
+Email: licensing@leucinetech.com
+Website: https://www.leucinetech.com
+
+### Trademark Notice
+
+"Streem", "Digital Work Instructions", and associated logos are trademarks of Leucine Technologies Private Limited. Use of these trademarks is subject to Leucine Technologies' trademark policy.
+
+### Export Control
+
+This software may be subject to export control laws and regulations. Users are responsible for ensuring compliance with applicable export control laws when using, distributing, or modifying this software.
+
+### Disclaimer
+
+This software is provided for educational and development purposes. While efforts have been made to ensure reliability and security, Leucine Technologies makes no warranties regarding the software's fitness for production use without proper testing and validation.
+
+For production deployments, please ensure:
+- Proper security configuration
+- Database backup and recovery procedures
+- Performance testing and optimization
+- Compliance with applicable regulations (FDA 21 CFR Part 11, SOX, GMP, etc.)
+
+### Support and Warranty
+
+This open-source version is provided without commercial support or warranty. For supported versions with enterprise-grade SLA, training, and professional services, please contact Leucine Technologies.
+
+### Contributing
+
+By contributing to this project, you agree that your contributions will be licensed under the same MIT License. See CONTRIBUTING.md for detailed contribution guidelines.
+
+---
+
+Last Updated: September 22, 2025
